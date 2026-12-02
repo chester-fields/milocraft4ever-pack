@@ -343,7 +343,7 @@ hash = "b6e2eda99e7e6273e8176f79caece9a416ed93aafbf2fa9e61a73cec81c7e27a"
 
 [[files]]
 file = "milo-live/mods/architectury-api.pw.toml"
-hash = "44391be60d4d86aca6997969089e5694e53f10e99d6c27c5001f24f85d688c87"
+hash = "1a23a853305b3f85d9441b3825fe616a92a4b198b059550ff9c6655f48127cc8"
 metafile = true
 
 [[files]]
@@ -353,7 +353,7 @@ metafile = true
 
 [[files]]
 file = "milo-live/mods/badoptimizations.pw.toml"
-hash = "fab0f8da4e12ee8f400a8f8a95619dc3aa6881ea0821a25f5cc6f2c77ecacf45"
+hash = "bbd30d0fa6d15e6bdd416eb787b9d9f08a0b2fa23564ccf8c7ae39f410a7b211"
 metafile = true
 
 [[files]]
@@ -368,7 +368,7 @@ metafile = true
 
 [[files]]
 file = "milo-live/mods/chat-heads.pw.toml"
-hash = "7959f11cce0c14ffae150d4a3126b04b70b0af815d25453110d2a8408011e9cb"
+hash = "c63d433459a0757fccc916fc523050ab42cb2fe85990eefc9d8ed797376abdcb"
 metafile = true
 
 [[files]]
@@ -378,7 +378,7 @@ metafile = true
 
 [[files]]
 file = "milo-live/mods/cloth-config.pw.toml"
-hash = "2b9727522c90a979eb9671ad7c5421443d91391b0697d1772146e6bfa19cb3c1"
+hash = "14547eb6c0001ea7845955fecf7c0093c2a66ce838fb3e532096ebb28114d912"
 metafile = true
 
 [[files]]
@@ -403,7 +403,7 @@ metafile = true
 
 [[files]]
 file = "milo-live/mods/dreamdisplays.pw.toml"
-hash = "31ccabaa4679a50d9998fe60fd82b2d548186737354634677d6ca2071c6cac2b"
+hash = "7ba89c242280f589ec759affa00c2044c86aae8ab80b3a1d8e6ccaff50379ffc"
 metafile = true
 
 [[files]]
@@ -413,37 +413,37 @@ metafile = true
 
 [[files]]
 file = "milo-live/mods/entity-model-features.pw.toml"
-hash = "d00381d69d0dba1911229acbc2f89887026d72cc0270a27c94c1e7d06a61fd19"
+hash = "bff09426b22baae5b9aff4cbc028126731805cab1b5dbb7f0a7432ac64b9002c"
 metafile = true
 
 [[files]]
 file = "milo-live/mods/entityculling.pw.toml"
-hash = "3d70571a3f55ab9d923addc371e87440286436b15141abf1ae780fa90dcbcf7d"
+hash = "de2e449e1257069f5b9570c66c52e30767b498c5722971a9f75a057794114d03"
 metafile = true
 
 [[files]]
 file = "milo-live/mods/entitytexturefeatures.pw.toml"
-hash = "c029d9c7873a6f072332e97d54422efa438bc8ae81d53bd1c078a6dd1644f0ce"
+hash = "ed40997521fc43250912c52dbcf791bd8c51c01285ec65de65a38423a75736b8"
 metafile = true
 
 [[files]]
 file = "milo-live/mods/eunomia.pw.toml"
-hash = "f009a6a9c322dc49edef4787e2ba6a6baab5995af87081afdba18915e0ef987f"
+hash = "d7d1e985be0f653ba0910e177532275e168b8400c0237a797a42b3a3dc029070"
 metafile = true
 
 [[files]]
 file = "milo-live/mods/euphoria-patches.pw.toml"
-hash = "ca1c7fb944dfc39eba1149b9e52a5589d17442696425d25fc63f5d66039a2e6d"
+hash = "aa331a8c82a9ed0ddaba9c75cb883c882c8df7d6edd9058a9d1a2590042b9816"
 metafile = true
 
 [[files]]
 file = "milo-live/mods/fabric-api.pw.toml"
-hash = "fb72a70cb53c63f1da4520c25c8a7d806cc1c733e827016615623b65d751852d"
+hash = "f2e351c2b4718afe539ee57231dfedd0570099b9f2705a676c38b26ab7bd9037"
 metafile = true
 
 [[files]]
 file = "milo-live/mods/fabric-language-kotlin.pw.toml"
-hash = "1811d49906aa7a1e7f1230535c6fec91be45129d028f7900cf35571a497e42b3"
+hash = "df3067d110b603115321ce67f9839cdbd9d7105551215b8e354f8d058fa8511d"
 metafile = true
 
 [[files]]
@@ -463,7 +463,7 @@ metafile = true
 
 [[files]]
 file = "milo-live/mods/globalpacks.pw.toml"
-hash = "47c4f2bb27dcc3f16bfb34be013064b4e65c499c683144df022067614c735646"
+hash = "0ce66b214634ef9f9c673ceed8898cc7273475aae836e7ce696cf1b264b70f0b"
 metafile = true
 
 [[files]]
@@ -513,7 +513,7 @@ metafile = true
 
 [[files]]
 file = "milo-live/mods/lithium.pw.toml"
-hash = "b44f3ab71e52f1aaae97cf8644f2316042de8b7777d6b6794567c8c7d220bd2b"
+hash = "bae28aaf888e212a4310264a51e585aa252051fcc2467c309670c7786b923ee5"
 metafile = true
 
 [[files]]
@@ -523,7 +523,7 @@ metafile = true
 
 [[files]]
 file = "milo-live/mods/modmenu.pw.toml"
-hash = "3feb5af047a7aabdcbae76e59f0c6603c61ef093d19c44f6d3ad76b48272a6dc"
+hash = "72547d463aa30174e26606970fba857db91ff5704a169105efeaf09bb73f82c6"
 metafile = true
 
 [[files]]
@@ -533,7 +533,7 @@ metafile = true
 
 [[files]]
 file = "milo-live/mods/mossylib.pw.toml"
-hash = "552185c96895df6b916e5f8c7f98016f2940f52bb6ebe41bd812b581977c756b"
+hash = "4a0ffe77f6fd3cee063ede651145047076a1ffe9e21c0ca5860f827597d2e3d4"
 metafile = true
 
 [[files]]
@@ -568,7 +568,7 @@ metafile = true
 
 [[files]]
 file = "milo-live/mods/player-animation-library.pw.toml"
-hash = "edcf67f591069ab1b95b375c673bce575b56869ae3ca3adccc6cfb7bf76e70ab"
+hash = "e1d10aeadc208dbfa1522e6b1de7e9cbfac45091acad2522b712c4ab5952bd25"
 metafile = true
 
 [[files]]
@@ -578,7 +578,7 @@ metafile = true
 
 [[files]]
 file = "milo-live/mods/presence-footsteps.pw.toml"
-hash = "279d7c9d5c8f3c2ba00181c7be8b4de3d6f51174301cb9eff632db1cb34a5477"
+hash = "83a9989f44399f82bfcb8ecfd1d8d1363155962d961bace4dfa3afb32da6b00d"
 metafile = true
 
 [[files]]
@@ -671,7 +671,7 @@ metafile = true
 
 [[files]]
 file = "milo-live/mods/zannaghs-armor-hider.pw.toml"
-hash = "d69b9acf52fbb6cdc41b44332ef7df1032850f59e111a87db6480d1ce2796c9d"
+hash = "6565a319f33f5f3600ce353f14e6ab3c4a562aab538dd5645df551d14bd8f442"
 metafile = true
 
 [[files]]
@@ -687,6 +687,11 @@ metafile = true
 [[files]]
 file = "milo-live/resourcepacks/patrix-32x.pw.toml"
 hash = "2ce8bd4ca617d9ef21ffcf8c0185a81d20cf4dead6ebb7f0183f29ef34d73875"
+metafile = true
+
+[[files]]
+file = "milo-live/shaderpacks/makeup-ultra-fast-shaders.pw.toml"
+hash = "8060f21acc11714131339d8b1503cbfe4408785d902c276f693681c7b5d14e16"
 metafile = true
 
 [[files]]
