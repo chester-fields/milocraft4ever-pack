@@ -11,6 +11,10 @@ hash = "c6d6dc1611c5104b0eabf7788b2754effabd87e2364c9106f6402637593bf6cd"
 preserve = true
 
 [[files]]
+file = "config/Custom Capes/features.properties"
+hash = "bd80627f1be17a7abfd5d7513eb3f7420b53d15428c627a731722683a6e63f45"
+
+[[files]]
 file = "config/Custom Capes/flight.properties"
 hash = "e1241346a51de2d0164dcdaedb38725ef3dad71f658771652291f9ba1d1fe727"
 preserve = true
@@ -18,7 +22,6 @@ preserve = true
 [[files]]
 file = "config/Custom Capes/winter.properties"
 hash = "44d351ab9c059ca8b5a74cf847b41f7bcdb6fa68eae67fed9d39c699cc88ce1f"
-preserve = true
 
 [[files]]
 file = "config/DistantHorizons.toml"
