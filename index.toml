@@ -1,6 +1,26 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/Custom Capes/cosmetics.properties"
+hash = "953aafe4c4d0df8fc557edd4e359dc1b2fc1c9054d79551a43a87fad92d8ee91"
+preserve = true
+
+[[files]]
+file = "config/Custom Capes/display.properties"
+hash = "c6d6dc1611c5104b0eabf7788b2754effabd87e2364c9106f6402637593bf6cd"
+preserve = true
+
+[[files]]
+file = "config/Custom Capes/flight.properties"
+hash = "e1241346a51de2d0164dcdaedb38725ef3dad71f658771652291f9ba1d1fe727"
+preserve = true
+
+[[files]]
+file = "config/Custom Capes/winter.properties"
+hash = "44d351ab9c059ca8b5a74cf847b41f7bcdb6fa68eae67fed9d39c699cc88ce1f"
+preserve = true
+
+[[files]]
 file = "config/DistantHorizons.toml"
 hash = "c63126317fcfb1dddd562f6f62274db8f42831a5134be5d6c872f404dc1cbf06"
 preserve = true
