@@ -1,13 +1,13 @@
 name = "Dream Displays"
-filename = "dreamdisplays-fabric-26.3-1.10.11.jar"
+filename = "dreamdisplays-fabric-26.3-1.10.12.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/4IIKQyBu/versions/p6WZgznM/dreamdisplays-fabric-26.3-1.10.11.jar"
+url = "https://cdn.modrinth.com/data/4IIKQyBu/versions/mnXItaUD/dreamdisplays-fabric-26.3-1.10.12.jar"
 hash-format = "sha512"
-hash = "97d0e2fbff4ff9d00617eb57fc21c61832663ee440975835d598848253c9dcbb082bf1f01bc22d2d32bf36b2e7bdb5d7892e330939d1cc47658e229a204ce816"
+hash = "f8c1e2df96909441e21dffafc7af8b47d8c9a79c95af956b3c28b8b03a74921e1d719e4914533831d3db0224ef89d066e81166874a14964c9c513ab968ba6e54"
 
 [update]
 [update.modrinth]
 mod-id = "4IIKQyBu"
-version = "p6WZgznM"
+version = "mnXItaUD"

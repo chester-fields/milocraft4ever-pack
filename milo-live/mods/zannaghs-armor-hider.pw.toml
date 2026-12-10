@@ -1,13 +1,13 @@
 name = "Armor Hider"
-filename = "armor-hider-fabric-0.15.0+26.3.jar"
+filename = "armor-hider-fabric-0.15.1+26.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/GgG2my3y/versions/Wff9W9J7/armor-hider-fabric-0.15.0%2B26.3.jar"
+url = "https://cdn.modrinth.com/data/GgG2my3y/versions/avlN2gzX/armor-hider-fabric-0.15.1%2B26.3.jar"
 hash-format = "sha512"
-hash = "9efef347fc77b8cc6ffd452489f5d8726f856a1de0251f874d30d2585effd9a46369154917c0c7ae910371dd1f8cf81c3a2d1d417f92babac6627e0beb21458a"
+hash = "0c10e4f50701c37b4a576b7fa8b321e5bdd87e7d14d07101618df50f1600073da414e3e44fd7301f44878e7cb6874205a70c93f0455351ef6221738605dc6df7"
 
 [update]
 [update.modrinth]
 mod-id = "GgG2my3y"
-version = "Wff9W9J7"
+version = "avlN2gzX"
