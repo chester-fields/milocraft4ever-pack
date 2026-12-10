@@ -1,13 +1,13 @@
 name = "Custom Capes"
-filename = "Custom-Capes-4.0.0+fabric-26.1-26.3-obf.jar"
+filename = "Custom-Capes-5.5.5+fabric-26.1-26.3-obf.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/ocbOUiHH/versions/XYMU44Wp/Custom-Capes-4.0.0%2Bfabric-26.1-26.3-obf.jar"
+url = "https://cdn.modrinth.com/data/ocbOUiHH/versions/Atxfqtlh/Custom-Capes-5.5.5%2Bfabric-26.1-26.3-obf.jar"
 hash-format = "sha512"
-hash = "d7e8fc040a406f8130f2afbf6de5b18a1b4e360791c535078012fb93bbdd4f12e46c350a4154c85a68ecde127783306f17dac730591eddc7af6388e675847bb1"
+hash = "337fe9e3aa889fca17a2c17097054c4de62d25d7e54d9ebc83e2d939865bb0de5632103605df227d85adf372e631f07de9b89ce48b091145a5c73c52565b34fb"
 
 [update]
 [update.modrinth]
 mod-id = "ocbOUiHH"
-version = "XYMU44Wp"
+version = "Atxfqtlh"

@@ -342,8 +342,18 @@ file = "milo-live/mods/MiloSPADebugHide-1.0.3.jar"
 hash = "b6e2eda99e7e6273e8176f79caece9a416ed93aafbf2fa9e61a73cec81c7e27a"
 
 [[files]]
+file = "milo-live/mods/appleskin.pw.toml"
+hash = "ff675667f4c6924a9eaebc42dc2df5306dc5e8b005e931d9d8b73cebad67d5eb"
+metafile = true
+
+[[files]]
 file = "milo-live/mods/architectury-api.pw.toml"
 hash = "1a23a853305b3f85d9441b3825fe616a92a4b198b059550ff9c6655f48127cc8"
+metafile = true
+
+[[files]]
+file = "milo-live/mods/armor-hud.pw.toml"
+hash = "2de428ceb3ba769487206f571f5d51434103b865258ac127a6632de96061c983"
 metafile = true
 
 [[files]]
@@ -393,7 +403,7 @@ metafile = true
 
 [[files]]
 file = "milo-live/mods/custom-capes-swkgaming_.pw.toml"
-hash = "1749d152cf952de28a5dd699b31d89f8e891fb3f15b93a9939877f7df83bc4be"
+hash = "37fea18b834f8e5dcc553c05140e2af9e31020df2fc6bca932dfbea81253616f"
 metafile = true
 
 [[files]]
@@ -463,7 +473,7 @@ metafile = true
 
 [[files]]
 file = "milo-live/mods/freecam.pw.toml"
-hash = "956925160888e1f05887dc1a5a97ba91ce0288b967d4d1dc826af52c737b1a29"
+hash = "2a9998ad6487570cab672ef12cf4e0ea94b50eea9ced042f3fb11c1248e2d8c1"
 metafile = true
 
 [[files]]
@@ -528,7 +538,7 @@ metafile = true
 
 [[files]]
 file = "milo-live/mods/modmenu.pw.toml"
-hash = "72547d463aa30174e26606970fba857db91ff5704a169105efeaf09bb73f82c6"
+hash = "96af9f932b4186b74202536db0b44e96f77acf71f328a453bb1d6e7cea1c21b4"
 metafile = true
 
 [[files]]
@@ -690,6 +700,11 @@ hash = "b588662439509c0c1779965edc119b4091d7409e127109fac256570d9a61f872"
 metafile = true
 
 [[files]]
+file = "milo-live/resourcepacks/no-pumpkin-blur.pw.toml"
+hash = "7a49bd2102e327b471d230ac519cdf7f104f7714c96ec959ebd3244187274df3"
+metafile = true
+
+[[files]]
 file = "milo-live/resourcepacks/patrix-32x.pw.toml"
 hash = "2ce8bd4ca617d9ef21ffcf8c0185a81d20cf4dead6ebb7f0183f29ef34d73875"
 metafile = true
@@ -729,7 +744,7 @@ hash = "56f2767f3ab024c796709a63ea9ae6d8b63109d72d2a6764c4699ca566387d85"
 
 [[files]]
 file = "options.txt"
-hash = "8c65542c100c431f27300681aed9859b2cd1d664a3f28ae32a8c4a9b6a353737"
+hash = "26ee467f5058e844452ef4768295752de513280e914070493bfe5de8991e8bc7"
 preserve = true
 
 [[files]]
@@ -781,5 +796,5 @@ metafile = true
 
 [[files]]
 file = "too_many_shortcuts.json"
-hash = "f5cc4d22bdced5cb36f7e351ffa9bafa3114befe5d1f9fc7d393f2d206e0f892"
+hash = "df6671fb417f96d0da5e5f15ee84d0f4349124355d12a4b9a7642c74a843f99f"
 preserve = true

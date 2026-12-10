@@ -14,3 +14,13 @@ tutorialStep:none
 skipMultiplayerWarning:true
 allowServerListing:true
 onboardAccessibility:false
+key_key.capesmod.inspect:key.keyboard.unknown
+key_key.capesmod.emote:key.keyboard.unknown
+key_key.capesmod.outfit:key.keyboard.unknown
+key_key.capesmod.profile:key.keyboard.unknown
+key_key.capesmod.weapon_inspect:key.keyboard.unknown
+key_key.capesmod.waypoint:key.keyboard.unknown
+key_key.capesmod.waypoints:key.keyboard.unknown
+key_key.capesmod.zoom:key.keyboard.unknown
+key_key.capesmod.photo:key.keyboard.unknown
+key_key.capesmod.free_look:key.keyboard.unknown

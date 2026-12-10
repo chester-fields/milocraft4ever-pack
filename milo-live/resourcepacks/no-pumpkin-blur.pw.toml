@@ -1,0 +1,13 @@
+name = "No Pumpkin Blur"
+filename = "No Pumpkin Blur 1.5.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/iQRsGaVM/versions/UPJXNysm/No%20Pumpkin%20Blur%201.5.zip"
+hash-format = "sha512"
+hash = "bc449959d71967a530fab7a9a87afe0ebcb5ab55eacc9d3c367c2b9981838d2c83db2897be46ca88318e405120a91a65dbb60c2f4f0d8931d5f2b2bc3dd9177e"
+
+[update]
+[update.modrinth]
+mod-id = "iQRsGaVM"
+version = "UPJXNysm"
