@@ -11,8 +11,3 @@ hash = "0028faf112b8d06ce99796805aab8a32e7cc7c1054c0c1d12e62ce6a2ca00d78c60469e1
 [update.modrinth]
 mod-id = "uCdwusMi"
 version = "IhoXrCRh"
-
-[option]
-optional = true
-description = "Default MiloCraft LOD renderer. Disable this if you want to use Voxy."
-default = true

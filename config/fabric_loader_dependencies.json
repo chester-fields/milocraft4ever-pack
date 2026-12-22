@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "overrides": {
+    "armor-hider": { "-depends": { "minecraft": "" } },
+    "eunomia": { "-depends": { "minecraft": "" } },
+    "distanthorizons": { "-depends": { "minecraft": "" } },
+    "timechanger": { "-depends": { "minecraft": "" } }
+  }
+}

@@ -1,0 +1,13 @@
+name = "Lighty"
+filename = "lighty-fabric-4.1.0+26.4.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/yjvKidNM/versions/mwSYqyeE/lighty-fabric-4.1.0%2B26.4.jar"
+hash-format = "sha512"
+hash = "edff1d1fdea0713726d7b16fdf802a1129645fe7e615f512e66d55afe276cc5cea38ad090815332044e8f818707853a9418e7ad52306b670d224a36a07b1cbaf"
+
+[update]
+[update.modrinth]
+mod-id = "yjvKidNM"
+version = "mwSYqyeE"

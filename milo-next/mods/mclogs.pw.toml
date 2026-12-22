@@ -1,0 +1,13 @@
+name = "mclo.gs"
+filename = "mclogs-fabric-26.4-3.4.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/6DdCzpTL/versions/fU1GQ1GA/mclogs-fabric-26.4-3.4.0.jar"
+hash-format = "sha512"
+hash = "07f8e6d5f3f09c0dd33f8f26d0793199af8e46f2300a5d005aac4166c8b1fb702c6a04897d2b08ca9a732dc4e9ad103c341118e7df8653d49437cb2189630e9c"
+
+[update]
+[update.modrinth]
+mod-id = "6DdCzpTL"
+version = "fU1GQ1GA"

@@ -1,0 +1,375 @@
+hash-format = "sha256"
+
+[[files]]
+file = "mods/3d-maps-0.8.2-26.4-MiloCraft.2.jar"
+hash = "dcc7404646e1c4a23ef0b88a82a53525ce540ffc0cbe5e9c2504f50b813b393b"
+
+[[files]]
+file = "mods/3dskinlayers.pw.toml"
+hash = "365f227f9158f6e3683e01bc535c85055b857d083b129de6d5b3ac2d89bdf7c6"
+metafile = true
+
+[[files]]
+file = "mods/Custom-Capes-5.6.0+fabric-26.1-26.4.jar"
+hash = "9208738dd5e0d24a8ab7485b68004b2db3cb4e7c90721fd0010def6f84572f39"
+
+[[files]]
+file = "mods/DistantHorizons-3.4.1-26.4-fabric-neoforge-MiloCraft.2.jar"
+hash = "f3c670f87442751e26c593051cfb45dd9698b4be9192becb9056aaeb4b9fd8fc"
+
+[[files]]
+file = "mods/MiloCraftXaeroWaystones-26.4-2.0.8.jar"
+hash = "e685f9db29004287a01036b9570269b0091aba70daf72e19701b66f493f5b17e"
+
+[[files]]
+file = "mods/MiloEmoteBridge-1.0.3-26.4.jar"
+hash = "3d411f64632992294151b7b10dc74b73e3f9fffdb876c23a5d1918a57393ba31"
+
+[[files]]
+file = "mods/MiloSPADebugHide-1.0.4-26.4.jar"
+hash = "f48abca192b08bf9f670d54e47ca2636bfef58cea13a0914c9aadce984f6508b"
+
+[[files]]
+file = "mods/PlayerCushions-1.1.0-26.4-MiloCraft.2.jar"
+hash = "8db5b39343b3246f5f6001434ca373eb604f8ac2cc1aad522e0777366602fb11"
+
+[[files]]
+file = "mods/SmoothPlayerAnimations_Fabric_26.4_2.1.0-MiloCraft.2.jar"
+hash = "0ea0dc90cb5da44b769e8261e88963bb9554b33b92d715ef4847efd0c67506a7"
+
+[[files]]
+file = "mods/appleskin.pw.toml"
+hash = "2f2051025788edb8f8b1095312a76feef2c5a999be6753fb335fb8fb8b77ef5c"
+metafile = true
+
+[[files]]
+file = "mods/architectury-api.pw.toml"
+hash = "c56e1d4b9f83cc103334c686bde1493c7e5c0b26c2988e33c5b20be550fd4828"
+metafile = true
+
+[[files]]
+file = "mods/armor-hud.pw.toml"
+hash = "17f20614c53e649d677bc834885a73c2ab6d93eeb1cd1d4a90da1c04d480a935"
+metafile = true
+
+[[files]]
+file = "mods/armor-poser.pw.toml"
+hash = "fc0a582e494968a7189faed7a951e453d4f0038227891c62a666eadd032b746f"
+metafile = true
+
+[[files]]
+file = "mods/asphodel-api.pw.toml"
+hash = "46ff9b26b537bb6694a06bb2c4fa71c42a9ff48306b390853e2d2e225f902dce"
+metafile = true
+
+[[files]]
+file = "mods/badoptimizations.pw.toml"
+hash = "6dfc11687f0e0f28dbda4b13c0f809460f569c20cabd2d6714889d3f5344ec06"
+metafile = true
+
+[[files]]
+file = "mods/bendable-cuboids.pw.toml"
+hash = "caf97bc0cdb68713c9b94f89c08e78bf332d2e46013e92339e48a4f5c942dad3"
+metafile = true
+
+[[files]]
+file = "mods/better-block-entities.pw.toml"
+hash = "e3ce27a932f12d472c566cf3a82b9e829d215cfc9f4559eaac87c65d3b22d8ea"
+metafile = true
+
+[[files]]
+file = "mods/chat-heads.pw.toml"
+hash = "0d1b5809ad943eb5f981fed8e44edade646c8a4456c1dec68a39ebf71c3429f2"
+metafile = true
+
+[[files]]
+file = "mods/chunksmith.pw.toml"
+hash = "c21f7cfb36f48d4f302c77b2d03aff4c27c1beedc72eed9982e7e3df96bc9bb9"
+metafile = true
+
+[[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "d1baa3277f105b145615790ea6c7f5ad57308a3c5480242dc4d25dfb33b6bfe9"
+metafile = true
+
+[[files]]
+file = "mods/continuity.pw.toml"
+hash = "aad07f6496bbf478116eaa0e82fa7fbdd022ca755b392029193e1090d76716b3"
+metafile = true
+
+[[files]]
+file = "mods/debugify.pw.toml"
+hash = "361d884a5475e301ee6606f56861fc7da16e581747ec63513a8525eead41ac31"
+metafile = true
+
+[[files]]
+file = "mods/dreamdisplays.pw.toml"
+hash = "511f253afc2c12f7c0f44b09c5586e9bdc58742603e26c0fa62a71c9c7fa176d"
+metafile = true
+
+[[files]]
+file = "mods/emotecraft.pw.toml"
+hash = "bec1701df5ce788b8deccb045d90f26e5524bfd45df481a6295234a2a38c35d8"
+metafile = true
+
+[[files]]
+file = "mods/entity-model-features.pw.toml"
+hash = "0321700cec783a0f62ed372e784061fd47b9238f3db64d6b07112844bec8f2f0"
+metafile = true
+
+[[files]]
+file = "mods/entityculling.pw.toml"
+hash = "b3bf063199b59d1ba40663f913944ecea0c06d0f51403685c75f86ea712a9e32"
+metafile = true
+
+[[files]]
+file = "mods/entitytexturefeatures.pw.toml"
+hash = "9f834f5c992aab6addba1b554a63c4e0b974de44cb92526ee84aea18142eef00"
+metafile = true
+
+[[files]]
+file = "mods/eunomia.pw.toml"
+hash = "3ef9361a0e033b0b1da415429af5097a4544cf97fb077c09f770cabf1c808da2"
+metafile = true
+
+[[files]]
+file = "mods/euphoria-patches.pw.toml"
+hash = "6501173c328201463f4dc79ef65a889320a41ef0d414f2a69cccede511b209d8"
+metafile = true
+
+[[files]]
+file = "mods/fabric-api.pw.toml"
+hash = "dba3b233ae8f967a94f5a3a0db984cbb8f5e6322aed789a4cc26654377c781d3"
+metafile = true
+
+[[files]]
+file = "mods/fabric-language-kotlin.pw.toml"
+hash = "df3067d110b603115321ce67f9839cdbd9d7105551215b8e354f8d058fa8511d"
+metafile = true
+
+[[files]]
+file = "mods/ferrite-core.pw.toml"
+hash = "069d81cab53c0141459ad4d70bcf3e10f17652f24cc62d3b4a0fc2cd2b700871"
+metafile = true
+
+[[files]]
+file = "mods/forge-config-api-port.pw.toml"
+hash = "d3829bbeff5ab4d98970e1ceaec29536024f01d575fa816e15d31f8b0c9901cd"
+metafile = true
+
+[[files]]
+file = "mods/freecam.pw.toml"
+hash = "76379824ff718394e9b8cf9fbcf0de6525fbf436bd191d341178c22ccf95f9dd"
+metafile = true
+
+[[files]]
+file = "mods/globalpacks.pw.toml"
+hash = "0a0af304a1735cd6ebf612ed74383d20d6b1f206341fbb0b079e5a118c8e0f2d"
+metafile = true
+
+[[files]]
+file = "mods/imageframeclient.pw.toml"
+hash = "a9e1504d95f19d31331c92b295b113b57424f017d4f003c5172b394bbcd5f578"
+metafile = true
+
+[[files]]
+file = "mods/immediatelyfast.pw.toml"
+hash = "e21b64481b1bd0f3f3760a50fa68bbcb5eb559980c9b881998f7e538c1894fd9"
+metafile = true
+
+[[files]]
+file = "mods/iris.pw.toml"
+hash = "6111cc8a8cd9eb29f54bbdd81fa2c1ca9c7c2b6816e3936413a8efc822a312ca"
+metafile = true
+
+[[files]]
+file = "mods/item-descriptions.pw.toml"
+hash = "a7e5c51b5387a80ed5ca317a962e5b6197b6f64b0f22babf99e3269b682121cf"
+metafile = true
+
+[[files]]
+file = "mods/jade.pw.toml"
+hash = "f3fc83957ab90eb829f9a15e7399a17f98842e03507bde78b0e0ef1daf5866fa"
+metafile = true
+
+[[files]]
+file = "mods/just-zoom.pw.toml"
+hash = "ea61bfd7bb29f33114bf1ef0bf91853907b8dacc5fb1fdbe47cecddb0aa3a25b"
+metafile = true
+
+[[files]]
+file = "mods/konkrete.pw.toml"
+hash = "fc2c082bae3a20d27aa0c3e0024f9142ef1abedb511fc5be44a58e8e50e098be"
+metafile = true
+
+[[files]]
+file = "mods/lambdynamiclights.pw.toml"
+hash = "12efe9ec8ecd0601fa9cf75c05a990e66f670018f4bb01c13d85495ade2d179e"
+metafile = true
+
+[[files]]
+file = "mods/lighty.pw.toml"
+hash = "5de8845a08865f65af74f25e86c8596364f73b069cead6cbc4d0c838374ff166"
+metafile = true
+
+[[files]]
+file = "mods/lithium.pw.toml"
+hash = "4906072aba45ef0bacdba28be961e73bbcbd4fc66b28365f548e70a998fbeaa1"
+metafile = true
+
+[[files]]
+file = "mods/mclogs.pw.toml"
+hash = "1d7ac251812edba5f1dd37168da25a9b9a4a2ee8771b90752144eb0442b32f8e"
+metafile = true
+
+[[files]]
+file = "mods/modmenu.pw.toml"
+hash = "9e06b2fb4e468b1d98296caea63877dda88da40127a197a8fa3191b9e6cec069"
+metafile = true
+
+[[files]]
+file = "mods/moreculling.pw.toml"
+hash = "a04221ee702f8b0f1eb75d5d45309bfc8fd53de8f6575ba26baa473dcb376b52"
+metafile = true
+
+[[files]]
+file = "mods/mossylib.pw.toml"
+hash = "2a85c994b314c5e48bc787c25e489f1045932433235d41c312b0bf4510d41bd1"
+metafile = true
+
+[[files]]
+file = "mods/mouse-tweaks.pw.toml"
+hash = "a9ce60f4fc38dd4fd81850cf6cd6dbd4edff9b4d412873baf46f137ced10a4ea"
+metafile = true
+
+[[files]]
+file = "mods/my_totem_doll.pw.toml"
+hash = "e3eb9eca3986105bd18aef78a8cde8ed9ef5304b44c979722e34d9cae4a3d7b5"
+metafile = true
+
+[[files]]
+file = "mods/not-enough-animations.pw.toml"
+hash = "2939a5645884f0baeaa5fab18796345ef38146e745c61d9fda3826242cabd0e1"
+metafile = true
+
+[[files]]
+file = "mods/patpat.pw.toml"
+hash = "3680ad35c26b48bf7ba75eff59fc668071ef916e24219f0348fa3906b6b16f62"
+metafile = true
+
+[[files]]
+file = "mods/ping-wheel.pw.toml"
+hash = "374fa218d2f39039becafa8fef7a951387cd52eb8d480c20f07dfda96778b2b8"
+metafile = true
+
+[[files]]
+file = "mods/placeholder-api.pw.toml"
+hash = "1204fdfb029409f0d60bde5227fafea43d030d7b50dffa8abeea612d16198906"
+metafile = true
+
+[[files]]
+file = "mods/player-animation-library.pw.toml"
+hash = "6ea1b74a192091360f2876fa3cb516968fc9ed3e966c0c30e93aa3f59c6e09de"
+metafile = true
+
+[[files]]
+file = "mods/presence-footsteps.pw.toml"
+hash = "3d675591685c441c394b93e86b5bd2156754db19c908bbd67139bf6d18685257"
+metafile = true
+
+[[files]]
+file = "mods/reeses-sodium-options.pw.toml"
+hash = "0f889d3ab2f715b91b95bc03639c4981f134060335b5b91bad48f2367f394af8"
+metafile = true
+
+[[files]]
+file = "mods/rpc-1.2.8-26.4-MiloCraft.1.jar"
+hash = "3903efd66f417054d04d9befc5bc05d328f6eb46d0bbb955156313c9bc961431"
+
+[[files]]
+file = "mods/screenshot-to-discord-client-1.3.10-26.4.jar"
+hash = "ef8ae146327edd1af168f82443a489d7759911ad2bd503a34075cc6de138e0c5"
+
+[[files]]
+file = "mods/shulker-box-labels.pw.toml"
+hash = "0a7e733fc3e4f6e9107d212b48196a3ede55834ec25fcbcd439dbbff955ad787"
+metafile = true
+
+[[files]]
+file = "mods/shulkerboxtooltip.pw.toml"
+hash = "826f292afbbad3a905119bc3e028f3f61f931b513906df324b41f959f92a79fc"
+metafile = true
+
+[[files]]
+file = "mods/simple-voice-chat.pw.toml"
+hash = "f28d04fb47f15af9fc3c13fc2637599b4faaf4b5a871c4c96194377c32d60128"
+metafile = true
+
+[[files]]
+file = "mods/sodium-extra.pw.toml"
+hash = "55a588626ed951aab90a12bf2683ba169d29d7fe6790aab74ce16407346cf1e3"
+metafile = true
+
+[[files]]
+file = "mods/sodium.pw.toml"
+hash = "5c0e98a448107ea40787cad89ca66320d493999b7a4820b2b2c1712f81074aed"
+metafile = true
+
+[[files]]
+file = "mods/sound-physics-remastered.pw.toml"
+hash = "ce6608af7bdeadf2d9b38a18a20618e0353c4c9880ae7784cb8ff47199cfdf7f"
+metafile = true
+
+[[files]]
+file = "mods/time-weather-changer.pw.toml"
+hash = "27c36e49ae5589b6e8e0504562b5c87e41740779b55743aa0c4c10c38f52743a"
+metafile = true
+
+[[files]]
+file = "mods/too-many-shortcuts.pw.toml"
+hash = "8b447cff9823dbfcb1f13b69a083760dc19de4d73f2cdbe519528a6991f56748"
+metafile = true
+
+[[files]]
+file = "mods/visuality.pw.toml"
+hash = "6d85ebb4bc055216332e0da104eea50da815590f1e36597d65f858e35500a5a4"
+metafile = true
+
+[[files]]
+file = "mods/wavey-capes.pw.toml"
+hash = "efeb0702877bfe6bd1683b6a26843d1692fc8fca3a3fbf8e9094e053b6d72299"
+metafile = true
+
+[[files]]
+file = "mods/xaeros-minimap.pw.toml"
+hash = "02d52352b7b1eff2eb5eaa151ad2638ac53897857b8caf89d89a05096eecd06c"
+metafile = true
+
+[[files]]
+file = "mods/xaeros-world-map.pw.toml"
+hash = "3ea87bda8400884cceb6ae96c604add1a2a553a9090fa97cdba4f9c27d334834"
+metafile = true
+
+[[files]]
+file = "mods/yacl.pw.toml"
+hash = "82ab906b13ddca91868dc285709222d775797d77fc60375ec3f0fa973c9e2526"
+metafile = true
+
+[[files]]
+file = "mods/zannaghs-armor-hider.pw.toml"
+hash = "1bc6602b80ab85b8a554637f78cf1bff994e250265014ce3219a7f567f1c333f"
+metafile = true
+
+[[files]]
+file = "payload.properties"
+hash = "47311928a7f416d5f15031b85fb126e29a0671a422ab0c8111d96a1ec1482111"
+
+[[files]]
+file = "resourcepacks/fresh-animations-extensions.pw.toml"
+hash = "277a3f4193241cb5b5925ceaf1ac057462224df261b55c14ed57690d269eb1ac"
+metafile = true
+
+[[files]]
+file = "resourcepacks/fresh-animations.pw.toml"
+hash = "18f7f90388e048b4c0da03822e9f12d1938bd855090b06de6c79ee27d14b60a7"
+metafile = true

@@ -1,0 +1,16 @@
+name = "MiloCraft4Ever - 26.4 Mods"
+author = "chester"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "15bf1e41c0f4b9b25b46abca02e711cd5a22a1a20546894212019d6b52204ef7"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "26.4.1"
+
+[options]
+acceptable-game-versions = ["26.4"]

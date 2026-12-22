@@ -1,0 +1,13 @@
+name = "Armor Hud"
+filename = "armor_hud-fabric-3.5.2+26.4.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/AghHBZC5/versions/s11EsIqG/armor_hud-fabric-3.5.2%2B26.4.1.jar"
+hash-format = "sha512"
+hash = "33a882e7bd9283af38e9702c7ba01d992e72326cea6268baa51e1c2ea1a858b1176edf2413d486dfb4eb3c6dd93397c199c7e730a81e035374fb6f6c3203f240"
+
+[update]
+[update.modrinth]
+mod-id = "AghHBZC5"
+version = "s11EsIqG"

@@ -1,0 +1,13 @@
+name = "ImageFrame Client"
+filename = "ImageFrameClient-26.4.1-fabric-1.2.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/7JSyQd4e/versions/W54HYLRx/ImageFrameClient-26.4.1-fabric-1.2.0.jar"
+hash-format = "sha512"
+hash = "98d070f1880f442a131797bac0a5d28328ff3fc9a236da5190821b681af9be1cf249b73bc9d942ba8b3e262d0e27bdcd60f455faae0189fca98ff5d6fe9a0bd6"
+
+[update]
+[update.modrinth]
+mod-id = "7JSyQd4e"
+version = "W54HYLRx"

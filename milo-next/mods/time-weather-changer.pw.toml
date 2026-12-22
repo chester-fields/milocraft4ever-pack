@@ -1,0 +1,13 @@
+name = "Time & Weather Changer"
+filename = "timechanger-fabric-1.4.0+26.4.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/R1xYzY0M/versions/LjAkCqbJ/timechanger-fabric-1.4.0%2B26.4.jar"
+hash-format = "sha512"
+hash = "420a04b661dfbe790dcc9fe1fbafdf31e834a55bd9d53db0487a0745e080e5ac95f5dc55eb6a4d5b121b51b6a540f7b666e0891a593ed21c4d17a3fd3983ec14"
+
+[update]
+[update.modrinth]
+mod-id = "R1xYzY0M"
+version = "LjAkCqbJ"

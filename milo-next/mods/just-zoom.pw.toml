@@ -1,0 +1,13 @@
+name = "Just Zoom"
+filename = "justzoom_fabric_3.1.1_MC_26.4.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/iAiqcykM/versions/LQwen398/justzoom_fabric_3.1.1_MC_26.4.jar"
+hash-format = "sha512"
+hash = "0178ddb09a5889a49aea5007f143f0c97ce85308d3e49b11707a8160084d35cc62fc562f0d45057d5c417f3603ddb6c8deb15ed594e4e7bf5a1355ae2361e272"
+
+[update]
+[update.modrinth]
+mod-id = "iAiqcykM"
+version = "LQwen398"

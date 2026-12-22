@@ -5,3 +5,8 @@
 .packwizignore
 README.md
 packwiz.exe
+
+milo-next/pack.toml
+milo-next/index.toml
+milo-next/packwiz.exe
+milo-next/.packwizignore

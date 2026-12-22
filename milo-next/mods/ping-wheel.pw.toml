@@ -1,0 +1,13 @@
+name = "Ping Wheel"
+filename = "Ping-Wheel-1.13.1-fabric-26.4.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/QQXAdCzh/versions/SeRyrq5v/Ping-Wheel-1.13.1-fabric-26.4.1.jar"
+hash-format = "sha512"
+hash = "9b64de99ec6cc0542bc2d3908014e49a35eb833161335741ad3b00b33a7cfa89e638b8d3d1028b383809173f46dc1534bc9f05255ac68208e466679153a809ba"
+
+[update]
+[update.modrinth]
+mod-id = "QQXAdCzh"
+version = "SeRyrq5v"

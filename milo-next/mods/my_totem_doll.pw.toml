@@ -1,0 +1,13 @@
+name = "My Totem Doll"
+filename = "MyTotemDoll-2.8.0+26.4+fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/ygYU16dG/versions/j7ZHyvsb/MyTotemDoll-2.8.0%2B26.4%2Bfabric.jar"
+hash-format = "sha512"
+hash = "49eba9dfd01e899a63ad8c1360b67292b4b6439b5527287f5f1cc3f9ab90dfb18513eaa68e6673290722b9bc24a4c2ea3a6da02b8f0b110fdf1cadceefaa7f99"
+
+[update]
+[update.modrinth]
+mod-id = "ygYU16dG"
+version = "j7ZHyvsb"

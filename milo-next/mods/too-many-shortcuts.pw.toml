@@ -1,0 +1,13 @@
+name = "Too Many Shortcuts"
+filename = "too-many-shortcuts-0.0.22.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/LH6juGaI/versions/hXjvIJzw/too-many-shortcuts-0.0.22.jar"
+hash-format = "sha512"
+hash = "21f29b56f97da80e8ac23e98293b4ff6a8ae3807e8fc2748b35e6359eb55fe00fa049e6d38b92dc157cdff8579a7c4c32180a9d11fae7ba58dbf1f0344d6dc9d"
+
+[update]
+[update.modrinth]
+mod-id = "LH6juGaI"
+version = "hXjvIJzw"
