@@ -819,9 +819,8 @@ hash = "0d1b5809ad943eb5f981fed8e44edade646c8a4456c1dec68a39ebf71c3429f2"
 metafile = true
 
 [[files]]
-file = "milo-next/mods/chunksmith.pw.toml"
-hash = "c21f7cfb36f48d4f302c77b2d03aff4c27c1beedc72eed9982e7e3df96bc9bb9"
-metafile = true
+file = "milo-next/mods/chunksmith-5.1.6+26.4-MiloCraft.1.jar"
+hash = "86d317fc2895cb68033224872a618d62d54ea3b385a842da413ccc830e15ce25"
 
 [[files]]
 file = "milo-next/mods/cloth-config.pw.toml"
