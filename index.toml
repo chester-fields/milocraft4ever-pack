@@ -750,10 +750,6 @@ file = "milo-next/mods/Custom-Capes-5.6.0+fabric-26.1-26.4.jar"
 hash = "9208738dd5e0d24a8ab7485b68004b2db3cb4e7c90721fd0010def6f84572f39"
 
 [[files]]
-file = "milo-next/mods/DistantHorizons-3.4.1-26.4-fabric-neoforge-MiloCraft.3.jar"
-hash = "40f31014db868c3a9ed5b29e7120f2ac6a8a1ea36b6dd977c8d855ccf66adcd2"
-
-[[files]]
 file = "milo-next/mods/MiloCraftXaeroWaystones-26.4-2.0.8.jar"
 hash = "e685f9db29004287a01036b9570269b0091aba70daf72e19701b66f493f5b17e"
 
@@ -819,8 +815,9 @@ hash = "0d1b5809ad943eb5f981fed8e44edade646c8a4456c1dec68a39ebf71c3429f2"
 metafile = true
 
 [[files]]
-file = "milo-next/mods/chunksmith-5.1.6+26.4-MiloCraft.1.jar"
-hash = "86d317fc2895cb68033224872a618d62d54ea3b385a842da413ccc830e15ce25"
+file = "milo-next/mods/chunksmith.pw.toml"
+hash = "dc5971a35b7a8f34d58ea29aaf8552b63833fb296a65ccedd763a54f994158e2"
+metafile = true
 
 [[files]]
 file = "milo-next/mods/cloth-config.pw.toml"
@@ -835,6 +832,11 @@ metafile = true
 [[files]]
 file = "milo-next/mods/debugify.pw.toml"
 hash = "361d884a5475e301ee6606f56861fc7da16e581747ec63513a8525eead41ac31"
+metafile = true
+
+[[files]]
+file = "milo-next/mods/distanthorizons.pw.toml"
+hash = "eeb2c26afcbaa315490d0532974fde6b0f33732d12d05c3d75d7e63971bc281f"
 metafile = true
 
 [[files]]
@@ -1041,6 +1043,11 @@ hash = "f28d04fb47f15af9fc3c13fc2637599b4faaf4b5a871c4c96194377c32d60128"
 metafile = true
 
 [[files]]
+file = "milo-next/mods/skyboxify.pw.toml"
+hash = "1e1c9740a1bf8bd3cf4d5cd6ba5deaf1f94af7ed6f4029d29f71e86a9d4883a0"
+metafile = true
+
+[[files]]
 file = "milo-next/mods/sodium-extra.pw.toml"
 hash = "55a588626ed951aab90a12bf2683ba169d29d7fe6790aab74ce16407346cf1e3"
 metafile = true
@@ -1141,6 +1148,10 @@ hash = "18ba908ae1f1545ac9239b31b3f6aaded7714df1b93ca0dd2774a0e5471ba353"
 file = "options.txt"
 hash = "26ee467f5058e844452ef4768295752de513280e914070493bfe5de8991e8bc7"
 preserve = true
+
+[[files]]
+file = "resourcepacks/Dramatic Skys Demo 1.5.3.36.6.zip"
+hash = "4473fd8d55b03d47fa9cc4db5fe6a81b6c43cc570d6d1cae58b427590a3f15ba"
 
 [[files]]
 file = "resourcepacks/IconFresh0.4.2MC26.3.zip"

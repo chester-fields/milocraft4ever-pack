@@ -1,0 +1,13 @@
+name = "Chunksmith"
+filename = "chunksmith-5.1.10+26.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/4BeAEBIb/versions/i8I7xP6I/chunksmith-5.1.10%2B26.4.jar"
+hash-format = "sha512"
+hash = "ff31051752a4934a790efbafa8e29681425edae1cd5ddd41e882476bf06cc585cbb37ea8f5ea6e2e8cd9699e9284347b38ae870e7ce1cf277399f24d6ca0bc6c"
+
+[update]
+[update.modrinth]
+mod-id = "4BeAEBIb"
+version = "i8I7xP6I"
