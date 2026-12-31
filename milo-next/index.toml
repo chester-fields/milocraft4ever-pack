@@ -26,6 +26,10 @@ file = "mods/MiloSPADebugHide-1.0.4-26.4.jar"
 hash = "f48abca192b08bf9f670d54e47ca2636bfef58cea13a0914c9aadce984f6508b"
 
 [[files]]
+file = "mods/MiloZipIndex-1.0.0-Fabric26.4.1.jar"
+hash = "44ab6d1f2aedda36436d79c4a65b9f445cbe985c64cddb92ba81f72695c26f1a"
+
+[[files]]
 file = "mods/PlayerCushions-1.1.0-26.4-MiloCraft.2.jar"
 hash = "8db5b39343b3246f5f6001434ca373eb604f8ac2cc1aad522e0777366602fb11"
 
@@ -40,12 +44,12 @@ metafile = true
 
 [[files]]
 file = "mods/architectury-api.pw.toml"
-hash = "c56e1d4b9f83cc103334c686bde1493c7e5c0b26c2988e33c5b20be550fd4828"
+hash = "648842406a8753b797a9ead3f16348e3cdb41e76b6dfa8dc0cc893dc103b4c15"
 metafile = true
 
 [[files]]
 file = "mods/armor-hud.pw.toml"
-hash = "17f20614c53e649d677bc834885a73c2ab6d93eeb1cd1d4a90da1c04d480a935"
+hash = "b4b50528afedd5d3f7716d1f013ccbaa1d23457b2cf417ff27ff4c3bc28e9246"
 metafile = true
 
 [[files]]
@@ -55,7 +59,7 @@ metafile = true
 
 [[files]]
 file = "mods/asphodel-api.pw.toml"
-hash = "46ff9b26b537bb6694a06bb2c4fa71c42a9ff48306b390853e2d2e225f902dce"
+hash = "dbf98459f1c14a317322d0e7dd8bde16b75cacb993e568aefefa33f0caa0b651"
 metafile = true
 
 [[files]]
@@ -70,17 +74,17 @@ metafile = true
 
 [[files]]
 file = "mods/better-block-entities.pw.toml"
-hash = "e3ce27a932f12d472c566cf3a82b9e829d215cfc9f4559eaac87c65d3b22d8ea"
+hash = "d01d7b4886acdccf7ea94143282039b6be5a672bc72275bddf9e400c2788856d"
 metafile = true
 
 [[files]]
 file = "mods/chat-heads.pw.toml"
-hash = "0d1b5809ad943eb5f981fed8e44edade646c8a4456c1dec68a39ebf71c3429f2"
+hash = "0bfc703c430824c6b67b48fa77a47fe1e23d44ad862a35fb5dde2a3d36812ad6"
 metafile = true
 
 [[files]]
 file = "mods/chunksmith.pw.toml"
-hash = "dc5971a35b7a8f34d58ea29aaf8552b63833fb296a65ccedd763a54f994158e2"
+hash = "a5d32ff3468bca00883b33a644a66805a887e8a5c030d5134a4016672b466117"
 metafile = true
 
 [[files]]
@@ -140,7 +144,7 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "dba3b233ae8f967a94f5a3a0db984cbb8f5e6322aed789a4cc26654377c781d3"
+hash = "f996947547f69eeda36f88b4d670cade34651c875e1b1ca39ea92a5fddad487c"
 metafile = true
 
 [[files]]
@@ -175,7 +179,7 @@ metafile = true
 
 [[files]]
 file = "mods/immediatelyfast.pw.toml"
-hash = "e21b64481b1bd0f3f3760a50fa68bbcb5eb559980c9b881998f7e538c1894fd9"
+hash = "ed3f860ddcb96f0e9d3ab01c89f82302316f8afa21d74dc1b45d795c548ad005"
 metafile = true
 
 [[files]]
@@ -235,7 +239,7 @@ metafile = true
 
 [[files]]
 file = "mods/mossylib.pw.toml"
-hash = "2a85c994b314c5e48bc787c25e489f1045932433235d41c312b0bf4510d41bd1"
+hash = "ffd1ec632518a608022261ea5852d3899893e48a6d5431800fb3fbd0bd6f0f25"
 metafile = true
 
 [[files]]
@@ -328,7 +332,7 @@ metafile = true
 
 [[files]]
 file = "mods/time-weather-changer.pw.toml"
-hash = "27c36e49ae5589b6e8e0504562b5c87e41740779b55743aa0c4c10c38f52743a"
+hash = "d73872eff5aaa20b3c7068382dd62684edc55ba682fe29438c91e5f219c8e514"
 metafile = true
 
 [[files]]
@@ -348,12 +352,12 @@ metafile = true
 
 [[files]]
 file = "mods/xaeros-minimap.pw.toml"
-hash = "02d52352b7b1eff2eb5eaa151ad2638ac53897857b8caf89d89a05096eecd06c"
+hash = "a4619ab2531f2f912aa27ece24f5bcdbc6ad6ba19e860ef7d98f6c6fed187e28"
 metafile = true
 
 [[files]]
 file = "mods/xaeros-world-map.pw.toml"
-hash = "3ea87bda8400884cceb6ae96c604add1a2a553a9090fa97cdba4f9c27d334834"
+hash = "f86637ff277af15d143296099c11dbfa9cb7a317d9899279c4b8d9476c30d6b9"
 metafile = true
 
 [[files]]
@@ -377,5 +381,5 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/fresh-animations.pw.toml"
-hash = "18f7f90388e048b4c0da03822e9f12d1938bd855090b06de6c79ee27d14b60a7"
+hash = "b9f5bbb8dba8adb2a051eaf40ac89afe376ed69fd347f6a03a6f5e080473706b"
 metafile = true
