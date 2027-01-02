@@ -22,8 +22,8 @@ file = "mods/MiloEmoteBridge-1.0.3-26.4.jar"
 hash = "3d411f64632992294151b7b10dc74b73e3f9fffdb876c23a5d1918a57393ba31"
 
 [[files]]
-file = "mods/MiloHorizon-1.0.0-Fabric26.4.1.jar"
-hash = "045eadbb778ffcba11dfa188ffbbc222e3cc3b5fe4cf41bd4f58ea9276a613dc"
+file = "mods/MiloHorizon-1.0.1-Fabric26.4.1.jar"
+hash = "6a39579830b96095d6b6ff32cff57d6bd7eb571865d56df78b4c825ad8952125"
 
 [[files]]
 file = "mods/MiloOptimizer-1.0.0-Fabric26.4.1.jar"
