@@ -30,8 +30,8 @@ file = "mods/MiloOptimizer-1.0.0-Fabric26.4.1.jar"
 hash = "dcf7b2e52fa2f937a451fc089ed623ef5290a7bf0a03004ae9c13cb47e8351a5"
 
 [[files]]
-file = "mods/MiloPhone-0.2.0-Fabric26.4.1.jar"
-hash = "a4920ace6879dcfbe91fad8eb4dcd76b2dafb7039d3ad33c960d2d3cb12a5c72"
+file = "mods/MiloPhone-0.2.2-Fabric26.4.1.jar"
+hash = "62a90001e255b746aaa242250dbc8fa134d7b544ff67b68449117e984f22a0a1"
 
 [[files]]
 file = "mods/MiloSPADebugHide-1.0.4-26.4.jar"
