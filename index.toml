@@ -762,8 +762,16 @@ file = "milo-next/mods/MiloEmoteBridge-1.0.3-26.4.jar"
 hash = "3d411f64632992294151b7b10dc74b73e3f9fffdb876c23a5d1918a57393ba31"
 
 [[files]]
+file = "milo-next/mods/MiloHorizon-1.0.0-Fabric26.4.1.jar"
+hash = "045eadbb778ffcba11dfa188ffbbc222e3cc3b5fe4cf41bd4f58ea9276a613dc"
+
+[[files]]
 file = "milo-next/mods/MiloOptimizer-1.0.0-Fabric26.4.1.jar"
 hash = "dcf7b2e52fa2f937a451fc089ed623ef5290a7bf0a03004ae9c13cb47e8351a5"
+
+[[files]]
+file = "milo-next/mods/MiloPhone-0.2.0-Fabric26.4.1.jar"
+hash = "a4920ace6879dcfbe91fad8eb4dcd76b2dafb7039d3ad33c960d2d3cb12a5c72"
 
 [[files]]
 file = "milo-next/mods/MiloSPADebugHide-1.0.4-26.4.jar"
@@ -965,6 +973,11 @@ metafile = true
 [[files]]
 file = "milo-next/mods/mclogs.pw.toml"
 hash = "1d7ac251812edba5f1dd37168da25a9b9a4a2ee8771b90752144eb0442b32f8e"
+metafile = true
+
+[[files]]
+file = "milo-next/mods/mineos.pw.toml"
+hash = "1f946f84a6b80fb12c3f67170d4e483c77c6f107bc0d33f634f304d45b350ef6"
 metafile = true
 
 [[files]]

@@ -1,0 +1,13 @@
+name = "MineOS"
+filename = "mineos-fabric-26.1-26.4.1-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "b4b446faa87145773b28e91f3ec2c91b3ed61f30"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10750451
+project-id = 1921219
