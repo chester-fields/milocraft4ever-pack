@@ -236,9 +236,8 @@ hash = "1d7ac251812edba5f1dd37168da25a9b9a4a2ee8771b90752144eb0442b32f8e"
 metafile = true
 
 [[files]]
-file = "mods/mineos.pw.toml"
-hash = "1f946f84a6b80fb12c3f67170d4e483c77c6f107bc0d33f634f304d45b350ef6"
-metafile = true
+file = "mods/mineos-fabric-26.1-26.4.1-1.0.0.jar"
+hash = "234f41f3e2bfea044b998cd5b02678f10546b9a3e6539c151564a558395f3499"
 
 [[files]]
 file = "mods/modmenu.pw.toml"
